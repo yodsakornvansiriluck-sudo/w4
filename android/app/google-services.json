@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "78102653911",
+    "project_id": "w4-yodsakorn",
+    "storage_bucket": "w4-yodsakorn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78102653911:android:cd0de4953853a889567992",
+        "android_client_info": {
+          "package_name": "com.example.w4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHlhTn-Eflvy36sY0I9UZGIucs7SbC0cQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78102653911:android:4e2ebd508bd78b3d567992",
+        "android_client_info": {
+          "package_name": "com.example.w4_yosakorn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHlhTn-Eflvy36sY0I9UZGIucs7SbC0cQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
